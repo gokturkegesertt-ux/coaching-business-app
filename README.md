@@ -2,9 +2,9 @@
 
 > A web app that helps independent fitness coaches in Turkey run their day-to-day business. Built and tested as a solo founder.
 
-**Status:** private beta with real coaches, public launch planned for 2027.
-**Role:** solo founder. I own product, design decisions and testing, and I build the code together with AI coding tools.
-**Code:** private repository. Happy to walk through it in an interview.
+- **Status:** private beta with real coaches, public launch planned for 2027.
+- **Role:** solo founder. I own product, design decisions and testing, and I build the code together with AI coding tools.
+- **Code:** private repository. Happy to walk through it in an interview.
 
 ---
 
